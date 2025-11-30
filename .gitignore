@@ -1,0 +1,25 @@
+# Node dependencies
+lambda/node_modules/
+lambda/npm-debug.log
+lambda/yarn-error.log
+
+# Lambda package
+lambda.zip
+
+# Terraform local files
+terraform/.terraform/
+terraform/.terraform.lock.hcl
+terraform/terraform.tfstate
+terraform/terraform.tfstate.backup
+
+# Sensitive inputs
+terraform/terraform.tfvars
+*.tfvars
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Local env files
+lambda/.env
+.env
